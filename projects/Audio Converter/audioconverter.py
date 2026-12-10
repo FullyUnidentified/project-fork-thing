@@ -5,7 +5,7 @@ if len(sys.argv) != 3:
     print(f"{sys.argv[0]} <audio file> <format>")
     sys.exit(1)
 
-filename = sys.argv[1]
+filename = sys.argv[1] # yooo I just added a comment here
 frm = sys.argv[2]
 
 # get absolute file paths
